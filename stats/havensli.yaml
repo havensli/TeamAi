@@ -1,5 +1,5 @@
 username: havensli
-updatedAt: 2026-11-27T09:19:07.353Z
+updatedAt: 2026-11-27T13:00:04.705Z
 skills:
   workbuddy-office-routing:
     count: 2
@@ -29,11 +29,11 @@ skills:
     count: 14
     lastUsed: 2026-11-27T06:53:29.226Z
 interventions:
-  sessions: 483
+  sessions: 484
   interrupt: 6
   toolReject: 5
   correction: 39
-prompts: 3595
+prompts: 3598
 tokens:
   input: 255677589
   output: 22899932
@@ -408,7 +408,7 @@ daily:
     sessionsEnded: 24
     sessionsSucceeded: 21
     promptTurns: 103
-    durationMs: 35425763
+    durationMs: 35515484
     sessionsCorrected: 3
     pricedRequests: 586
     costMicros: 14882608
@@ -416,7 +416,7 @@ daily:
     cacheEligibleInputTokens: 259647941
     priceVersion: litellm-2026-10-31-b264711
 attended:
-  prompts: 2941
+  prompts: 2944
   tokens:
     input: 244536559
     output: 21684431
@@ -741,7 +741,7 @@ attended:
       sessionsEnded: 24
       sessionsSucceeded: 21
       promptTurns: 103
-      durationMs: 35425763
+      durationMs: 35515484
       sessionsCorrected: 3
       pricedRequests: 586
       costMicros: 14882608
@@ -749,7 +749,7 @@ attended:
       cacheEligibleInputTokens: 259647941
       priceVersion: litellm-2026-10-31-b264711
   interventions:
-    sessions: 443
+    sessions: 444
     interrupt: 6
     toolReject: 5
     correction: 23
@@ -762,11 +762,11 @@ outcomes:
         output: 471365
       interventions: 1
     none:
-      sessions: 377
+      sessions: 388
       tokens:
-        input: 136257340
-        output: 11187549
-      interventions: 11
+        input: 138735333
+        output: 12080015
+      interventions: 13
   unattended:
     none:
       sessions: 15
