@@ -1,5 +1,5 @@
 username: havensli
-updatedAt: 2026-11-27T16:17:57.265Z
+updatedAt: 2026-11-30T00:42:21.712Z
 skills:
   workbuddy-office-routing:
     count: 2
@@ -23,21 +23,21 @@ skills:
     count: 10
     lastUsed: 2026-11-14T07:36:13.558Z
   overview-architecture-design:
-    count: 1
-    lastUsed: 2026-11-12T02:07:34.186Z
+    count: 2
+    lastUsed: 2026-11-28T05:41:26.677Z
   open-code-review:
     count: 14
     lastUsed: 2026-11-27T06:53:29.226Z
 interventions:
-  sessions: 484
+  sessions: 485
   interrupt: 6
   toolReject: 5
   correction: 39
-prompts: 3625
+prompts: 3637
 tokens:
-  input: 256060557
-  output: 22959050
-  cacheRead: 4954280644
+  input: 264666571
+  output: 23328166
+  cacheRead: 5086628420
   cacheCreation: 11498576
 daily:
   2026-10-15:
@@ -407,20 +407,20 @@ daily:
   2026-11-27:
     sessionsEnded: 25
     sessionsSucceeded: 22
-    promptTurns: 133
-    durationMs: 39019737
+    promptTurns: 144
+    durationMs: 45996539
     sessionsCorrected: 3
     pricedRequests: 586
     costMicros: 14882608
-    cacheReadTokens: 270484573
-    cacheEligibleInputTokens: 276069658
+    cacheReadTokens: 402832349
+    cacheEligibleInputTokens: 417023448
     priceVersion: litellm-2026-10-31-b264711
 attended:
-  prompts: 2971
+  prompts: 2983
   tokens:
-    input: 244919527
-    output: 21743549
-    cacheRead: 4717148231
+    input: 253525541
+    output: 22112665
+    cacheRead: 4849496007
     cacheCreation: 11498576
   daily:
     2026-10-23:
@@ -740,16 +740,16 @@ attended:
     2026-11-27:
       sessionsEnded: 25
       sessionsSucceeded: 22
-      promptTurns: 133
-      durationMs: 39019737
+      promptTurns: 144
+      durationMs: 45996539
       sessionsCorrected: 3
       pricedRequests: 586
       costMicros: 14882608
-      cacheReadTokens: 270484573
-      cacheEligibleInputTokens: 276069658
+      cacheReadTokens: 402832349
+      cacheEligibleInputTokens: 417023448
       priceVersion: litellm-2026-10-31-b264711
   interventions:
-    sessions: 444
+    sessions: 445
     interrupt: 6
     toolReject: 5
     correction: 23
@@ -762,10 +762,10 @@ outcomes:
         output: 471365
       interventions: 1
     none:
-      sessions: 403
+      sessions: 406
       tokens:
-        input: 141210290
-        output: 12816786
+        input: 150369447
+        output: 13284656
       interventions: 14
   unattended:
     none:
