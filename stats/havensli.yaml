@@ -1,5 +1,5 @@
 username: havensli
-updatedAt: 2026-12-01T14:46:35.691Z
+updatedAt: 2026-12-01T16:24:25.395Z
 skills:
   workbuddy-office-routing:
     count: 2
@@ -408,7 +408,7 @@ daily:
     sessionsEnded: 25
     sessionsSucceeded: 21
     promptTurns: 216
-    durationMs: 92791314
+    durationMs: 94379040
     sessionsCorrected: 4
     pricedRequests: 586
     costMicros: 14882608
@@ -751,7 +751,7 @@ attended:
       sessionsEnded: 25
       sessionsSucceeded: 21
       promptTurns: 216
-      durationMs: 92791314
+      durationMs: 94379040
       sessionsCorrected: 4
       pricedRequests: 586
       costMicros: 14882608
@@ -782,10 +782,10 @@ outcomes:
         output: 471365
       interventions: 1
     none:
-      sessions: 413
+      sessions: 415
       tokens:
-        input: 150369447
-        output: 13284656
+        input: 159027859
+        output: 14841912
       interventions: 14
   unattended:
     none:
