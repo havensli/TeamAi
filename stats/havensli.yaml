@@ -1,5 +1,5 @@
 username: havensli
-updatedAt: 2026-12-09T10:55:28.128Z
+updatedAt: 2026-12-09T11:46:46.314Z
 skills:
   workbuddy-office-routing:
     count: 2
@@ -33,11 +33,11 @@ interventions:
   interrupt: 7
   toolReject: 5
   correction: 54
-prompts: 4620
+prompts: 4625
 tokens:
-  input: 330228664
-  output: 33206154
-  cacheRead: 6967337687
+  input: 330661014
+  output: 33304917
+  cacheRead: 6969247236
   cacheCreation: 11498576
 daily:
   2026-10-15:
@@ -482,20 +482,20 @@ daily:
   2026-12-09:
     sessionsEnded: 32
     sessionsSucceeded: 32
-    promptTurns: 73
-    durationMs: 15575588
+    promptTurns: 78
+    durationMs: 17559454
     sessionsCorrected: 0
     pricedRequests: 1460
     costMicros: 22180105
-    cacheReadTokens: 57263806
-    cacheEligibleInputTokens: 60829755
-    priceVersion: litellm-2026-10-31-b264711
+    cacheReadTokens: 59173355
+    cacheEligibleInputTokens: 63171654
+    priceVersion: reported
 attended:
-  prompts: 3966
+  prompts: 3971
   tokens:
-    input: 319087634
-    output: 31990653
-    cacheRead: 6730205274
+    input: 319519984
+    output: 32089416
+    cacheRead: 6732114823
     cacheCreation: 11498576
   daily:
     2026-10-23:
@@ -890,14 +890,14 @@ attended:
     2026-12-09:
       sessionsEnded: 32
       sessionsSucceeded: 32
-      promptTurns: 73
-      durationMs: 15575588
+      promptTurns: 78
+      durationMs: 17559454
       sessionsCorrected: 0
       pricedRequests: 1460
       costMicros: 22180105
-      cacheReadTokens: 57263806
-      cacheEligibleInputTokens: 60829755
-      priceVersion: litellm-2026-10-31-b264711
+      cacheReadTokens: 59173355
+      cacheEligibleInputTokens: 63171654
+      priceVersion: reported
   interventions:
     sessions: 571
     interrupt: 7
@@ -912,10 +912,10 @@ outcomes:
         output: 1349957
       interventions: 3
     none:
-      sessions: 495
+      sessions: 502
       tokens:
-        input: 167627310
-        output: 16446961
+        input: 167876089
+        output: 16450566
       interventions: 16
   unattended:
     none:
