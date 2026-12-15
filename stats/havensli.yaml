@@ -1,5 +1,5 @@
 username: havensli
-updatedAt: 2026-12-14T16:57:07.844Z
+updatedAt: 2026-12-15T00:15:28.126Z
 skills:
   workbuddy-office-routing:
     count: 2
@@ -33,11 +33,11 @@ interventions:
   interrupt: 7
   toolReject: 5
   correction: 62
-prompts: 4940
+prompts: 4949
 tokens:
-  input: 358913836
-  output: 36261675
-  cacheRead: 7445742015
+  input: 359516071
+  output: 36345690
+  cacheRead: 7450710752
   cacheCreation: 11498576
 daily:
   2026-10-15:
@@ -385,8 +385,8 @@ daily:
   2026-11-25:
     sessionsEnded: 71
     sessionsSucceeded: 69
-    promptTurns: 323
-    durationMs: 73784461
+    promptTurns: 324
+    durationMs: 73910142
     sessionsCorrected: 2
     pricedRequests: 1350
     costMicros: 20554864
@@ -428,13 +428,13 @@ daily:
   2026-12-02:
     sessionsEnded: 3
     sessionsSucceeded: 3
-    promptTurns: 46
-    durationMs: 12919704
+    promptTurns: 53
+    durationMs: 14287648
     sessionsCorrected: 0
     pricedRequests: 1
     costMicros: 0
-    cacheReadTokens: 38289948
-    cacheEligibleInputTokens: 44286434
+    cacheReadTokens: 43258685
+    cacheEligibleInputTokens: 49857406
     priceVersion: litellm-2026-10-31-b264711
   2026-12-03:
     sessionsEnded: 1
@@ -482,8 +482,8 @@ daily:
   2026-12-09:
     sessionsEnded: 32
     sessionsSucceeded: 32
-    promptTurns: 218
-    durationMs: 252833596
+    promptTurns: 219
+    durationMs: 252868972
     sessionsCorrected: 1
     pricedRequests: 1471
     costMicros: 22387493
@@ -532,13 +532,13 @@ daily:
     costMicros: 1335482
     cacheReadTokens: 50014204
     cacheEligibleInputTokens: 53921772
-    priceVersion: litellm-2026-10-31-b264711
+    priceVersion: reported
 attended:
-  prompts: 4286
+  prompts: 4295
   tokens:
-    input: 347772806
-    output: 35046174
-    cacheRead: 7208609602
+    input: 348375041
+    output: 35130189
+    cacheRead: 7213578339
     cacheCreation: 11498576
   daily:
     2026-10-23:
@@ -836,8 +836,8 @@ attended:
     2026-11-25:
       sessionsEnded: 71
       sessionsSucceeded: 69
-      promptTurns: 323
-      durationMs: 73784461
+      promptTurns: 324
+      durationMs: 73910142
       sessionsCorrected: 2
       pricedRequests: 1350
       costMicros: 20554864
@@ -879,13 +879,13 @@ attended:
     2026-12-02:
       sessionsEnded: 3
       sessionsSucceeded: 3
-      promptTurns: 46
-      durationMs: 12919704
+      promptTurns: 53
+      durationMs: 14287648
       sessionsCorrected: 0
       pricedRequests: 1
       costMicros: 0
-      cacheReadTokens: 38289948
-      cacheEligibleInputTokens: 44286434
+      cacheReadTokens: 43258685
+      cacheEligibleInputTokens: 49857406
       priceVersion: litellm-2026-10-31-b264711
     2026-12-03:
       sessionsEnded: 1
@@ -933,8 +933,8 @@ attended:
     2026-12-09:
       sessionsEnded: 32
       sessionsSucceeded: 32
-      promptTurns: 218
-      durationMs: 252833596
+      promptTurns: 219
+      durationMs: 252868972
       sessionsCorrected: 1
       pricedRequests: 1471
       costMicros: 22387493
@@ -983,7 +983,7 @@ attended:
       costMicros: 1335482
       cacheReadTokens: 50014204
       cacheEligibleInputTokens: 53921772
-      priceVersion: litellm-2026-10-31-b264711
+      priceVersion: reported
   interventions:
     sessions: 589
     interrupt: 7
@@ -998,10 +998,10 @@ outcomes:
         output: 1840180
       interventions: 3
     none:
-      sessions: 542
+      sessions: 546
       tokens:
-        input: 170395433
-        output: 16772236
+        input: 173780073
+        output: 17456372
       interventions: 22
   unattended:
     none:
