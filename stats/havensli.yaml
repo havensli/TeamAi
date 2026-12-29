@@ -1,14 +1,59 @@
 username: havensli
-updatedAt: 2026-10-15T12:33:57.257Z
-skills: {}
+updatedAt: 2026-12-29T13:15:05.564Z
+skills:
+  workbuddy-pptx:
+    count: 1
+    lastUsed: 2026-10-15T12:33:58.534Z
 interventions:
-  sessions: 7
+  sessions: 438
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 5
+prompts: 40
 tokens:
-  input: 0
-  output: 0
-  cacheRead: 0
+  input: 4265067
+  output: 212410
+  cacheRead: 25681001
   cacheCreation: 0
+daily:
+  2026-12-18:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 20
+    durationMs: 6193222
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+  2026-12-23:
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 8
+    durationMs: 988214
+    sessionsCorrected: 0
+    pricedRequests: 27
+    costMicros: 155590
+    cacheReadTokens: 1145323
+    cacheEligibleInputTokens: 2558822
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-25:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 7771
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+  2026-12-29:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 5682
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
